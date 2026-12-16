@@ -1,4 +1,4 @@
-"""Chapter 1: Hello World Agent using Strands Agents SDK."""
+"" Modulo 1: Hello World Agent using Strands Agents SDK."""
 
 from strands import Agent
 from strands.models.bedrock import BedrockModel
