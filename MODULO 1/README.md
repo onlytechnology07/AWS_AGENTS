@@ -1,4 +1,4 @@
-# Chapter 1: Hello World Agents
+# Modulo 1: Hello World Agents
 
 Minimal examples of building AI agents with Amazon Bedrock using two different frameworks.
 
