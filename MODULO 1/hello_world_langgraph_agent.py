@@ -1,4 +1,4 @@
-"""Chapter 1: Hello World Agent using LangGraph with Amazon Bedrock."""
+"""Modulo 1: Hello World Agent using LangGraph with Amazon Bedrock."""
 
 from langchain.chat_models import init_chat_model
 from langchain.tools import tool
